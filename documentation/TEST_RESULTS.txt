@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/claude/military_asset_management/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/claude/military_asset_management
+collecting ... collected 4 items
+
+backend/tests/test_api.py::test_auth PASSED                              [ 25%]
+backend/tests/test_api.py::test_roles PASSED                             [ 50%]
+backend/tests/test_api.py::test_flow PASSED                              [ 75%]
+backend/tests/test_api.py::test_audit PASSED                             [100%]
+
+============================== 4 passed in 3.43s ===============================
