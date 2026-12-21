@@ -4,7 +4,7 @@ import {BarChart,Bar,XAxis,YAxis,Tooltip,Legend,ResponsiveContainer} from 'recha
 import './style.css';
 const get=()=>JSON.parse(sessionStorage.getItem('s')||'null');
 async function api(path,body){
-  const r=await fetch('/api/'+path,{method:body?'POST':'GET',headers:{'Content-Type':'application/json',Authorization:'Bearer '+(get()?.token||'')},body:body&&JSON.stringify(body)});
+  const r=await fetch('https://military-asset-backend-v0p0.onrender.com/api/'+path,{method:body?'POST':'GET',headers:{'Content-Type':'application/json',Authorization:'Bearer '+(get()?.token||'')},body:body&&JSON.stringify(body)});
   const d=await r.json().catch(()=>({error:'Server unreachable'}));
   if(r.status===401&&get()){sessionStorage.clear();location.reload()}
   if(!r.ok)throw Error(d.error);return d;
